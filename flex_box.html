@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Flex Box practice</title>
+  <link rel="stylesheet" href="/styles/flex_box.css" >
+
+
+
+</head>
+<body style="padding-bottom: 1000px;">
+
+
+  <div class="main-flexbox">
+    <div class="img-flex">
+      <img class="cat-img" src="/thumbnails/cat-2.jpeg">
+    </div>
+
+    <div class="about-video">
+      <div class="author-info">
+        <div class="author">
+          supersimple.dev
+        </div>
+        <div class="author-email">
+          &#64;SuperSimpleDev
+        </div>
+      </div>
+      <div class="title">
+        What is backend web development&#63; A complete Overview. New video is up!
+      </div>
+
+      <div class="video-box">
+        <div class="grey-space"></div>
+        <div class="flex-box">
+          <div class="app">
+            youtube.com
+          </div>
+          <div class="video-link">
+            Backend web development - a complete Overview(2021) 
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+<!-- <div class="main-container" >
+  <div class="box-container">
+      All INBOXES
+  </div>
+
+  <div class="profile-container">
+    <div class="cat-container">
+       <img class="cat-img" src="/thumbnails/cat-1.jpeg">
+    </div>
+   
+    <div class="discription-container">
+      <div class="discription">
+        Chewy Promotions
+      </div>
+      <div class="time">
+        4:58 PM
+      </div>
+      <div class="discription-2">
+        Biggest sales of the year!
+      </div>
+      <div class="discription-3">
+         Hey there!We're writing to tell you about our...
+      </div>
+    </div>
+  </div>
+
+  <div class="profile-container">
+    <div class="cat-container">
+       <img class="cat-img" src="/thumbnails/cat-2.jpeg">
+    </div>
+   
+    <div class="discription-container">
+      <div class="discription">
+        Best Buy
+      </div>
+      <div class="time">
+        12:32 PM
+      </div>
+      <div class="discription-2">
+        Your Best Buy eReceipt
+      </div>
+      <div class="discription-3">
+         Thank you for shopping at Best Buy, here is...
+      </div>
+    </div>
+  </div>
+
+  <div class="profile-container">
+    <div class="cat-container">
+       <img class="cat-img" src="/thumbnails/dog.jpeg">
+    </div>
+   
+    <div class="discription-container">
+      <div class="discription">
+        Netflix
+      </div>
+      <div class="time">
+        9:00 PM
+      </div>
+      <div class="discription-2">
+        Heres' what's comming soon to Netflix
+      </div>
+      <div class="discription-3">
+         Here's what coming soon to Netflix...
+      </div>
+    </div>
+  </div>
+</div> -->
+
+
+  <!-- <div style="
+  margin-top: 30px;
+    display: flex;
+    flex-direction: row;">
+
+    <div style="background-color: lightblue;
+    width: 100px;">
+      100px
+    </div>
+
+    <div style="background-color: lightpink;
+    width: 100px;">
+      100px
+    </div>
+
+    <div style="background-color: lightblue;flex: 1;">
+      flex 1
+    </div>
+  </div>
+
+  <div style="
+    margin-top: 50px;
+    height: 70px;
+    border-width: 1px;
+    border-style:solid ;
+    border-color:grey;
+    display: flex;
+    flex-direction:row;
+    justify-content: center;">
+
+    <div style="background-color: lightblue;
+    width: 100px;">
+      100px
+    </div>
+
+    <div style="background-color: lightpink;
+    width: 100px;">
+      100px
+    </div>
+
+    <div style="background-color: lightblue;width: 100px;">
+      100px
+    </div>
+  </div>
+
+  <div style="
+    margin-top: 50px;
+    height: 70px;
+    border-width: 1px;
+    border-style:solid ;
+    border-color:grey;
+    display: flex;
+    flex-direction:row;
+    justify-content: space-between;">
+
+    <div style="background-color: lightblue;
+    width: 100px;">
+      100px
+    </div>
+
+    <div style="background-color: lightpink;
+    width: 100px;">
+      100px
+    </div>
+
+    <div style="background-color: lightblue;width: 100px;">
+      100px
+    </div>
+  </div>
+
+  <div style="
+    margin-top: 50px;
+    height: 70px;
+    border-width: 1px;
+    border-style:solid ;
+    border-color:grey;
+    display: flex;
+    flex-direction:row;
+    justify-content: space-between;
+    align-items: center;">
+
+    <div style="background-color: lightblue;
+    width: 100px;">
+      100px
+    </div>
+
+    <div style="background-color: lightpink;
+    width: 100px;">
+      100px
+    </div>
+
+    <div style="background-color: lightblue;width: 100px;">
+      100px
+    </div>
+  </div>
+
+  <div style="margin-top: 50px;
+    display: flex;
+    flex-direction: row;">
+    <div style="background-color: lightblue;
+    width: 200px;">
+      200px
+    </div>
+    <div style="background-color: lightpink;
+    width: 75px;">
+      75px
+    </div>
+  </div>
+
+  <div style="margin-top: 30px;
+    display: flex;
+    flex-direction: row;">
+    <div style="background-color: lightblue;
+    width: 50px;">
+      item1
+    </div>
+
+    <div style="background-color: lightpink;
+    flex: 1;">
+      item2
+    </div>
+
+    <div style="background-color: lightblue;
+    width: 75px;">
+      item3
+    </div>
+  </div>
+
+  <div style="margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;">
+    <div style="background-color: lightpink;
+    ">
+      item1
+    </div>
+
+    <div style="background-color: lightpink;
+    ">
+      item2
+    </div>
+
+    <div style="background-color: lightpink;
+    ">
+      item3
+    </div>
+
+    <div style="background-color: lightpink;
+    ">
+      item4
+    </div>
+  </div>
+
+  <div style="margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-color: grey;
+    border-style: solid ;
+    border-width: 1px;
+    height: 70px;">
+    <div style="background-color: lightpink;
+    ">
+      item1
+    </div>
+
+    <div style="background-color: lightpink;
+    ">
+      item2
+    </div>
+  </div> -->
+
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+p{
+  font-family:Montserrat;
+  margin-top: 0px;
+  margin-bottom:0px;
+}
+.Class-Model{
+    font-size: 60px;
+    vertical-align: center;
+    text-align: center;
+    padding-top: 0px;
+    font-weight: bold;
+  }
+.Order{
+  margin-top: 5px;
+  text-align: center;
+  font-size:25px;
+}
+.Delivery{
+  text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
